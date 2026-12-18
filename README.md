@@ -4,13 +4,13 @@
 
 Bob Steeger · Product Experimentation · 12/01/2026
 
-This repo is my final project for the **Product Experimentation Certification**, a growth strategy for FinWise. One folder per module; this README is **The Story** that ties them together, and the **Final Project Deliverables Builder** pulls your module files into your final presentation.
+This repo is my final project for the **Product Experimentation Certification**, a growth strategy for FinWise. One folder per module; this README is **The Story** that ties them together, and the HTML presentation brings the six module decisions together.
 
-**How to use this template:** click **Use this template → Create a new repository**, name it `finwise-strategy`, and commit each module's deliverable to its folder during the labs.
+**Pricing recommendation:** Test one useful financial answer free, with a monthly subscription for ongoing forecast updates and monthly reviews. FinWise absorbs the cost of the initial answer for users who may never subscribe. This is a packaging hypothesis, separate from the Module 5 onboarding experiment. Paid conversion is the main outcome, with modeling usage as a supporting signal and paid retention assessed over time.
 
 ---
 
-[Open the presentation draft](final-presentation.html). It covers Modules 1–5 and the reflection. Pricing will be added after the final class.
+[Open the final presentation](final-presentation.html). It covers all six modules and the reflection, including the monthly subscription and pricing recommendation. Download or clone the repository and open the HTML file in a browser to view the presentation and linked prototypes.
 
 ## Deliverables at a glance
 
