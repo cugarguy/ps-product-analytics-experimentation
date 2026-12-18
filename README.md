@@ -1,6 +1,6 @@
 # FinWise, A Product-Led Growth Strategy
 
-> _(one-line growth thesis)_
+> Help small-business owners reach a useful financial answer quickly, then return for a monthly review—and test whether those experiences improve conversion and retention.
 
 Bob Steeger · Product Experimentation · 12/01/2026
 
@@ -9,6 +9,8 @@ This repo is my final project for the **Product Experimentation Certification**,
 **How to use this template:** click **Use this template → Create a new repository**, name it `finwise-strategy`, and commit each module's deliverable to its folder during the labs.
 
 ---
+
+[Open the presentation draft](final-presentation.html). It covers Modules 1–5 and the reflection. Pricing will be added after the final class.
 
 ## Deliverables at a glance
 
@@ -25,11 +27,11 @@ This repo is my final project for the **Product Experimentation Certification**,
 
 ## The Story
 
-**Growth thesis:** _one line, the through-line from bet to model._
+**Growth thesis:** Help small-business owners reach a useful financial answer quickly, then return for a monthly review—and test whether those experiences improve conversion and retention.
 
-- **One friction.** _the hard part; what fought you._
-- **One Aha.** _the moment the strategy clicked._
-- **Takeaways.** _what stuck about experimentation as a system._
+- **One friction.** The hardest part was understanding what the data was actually telling me, especially when it challenged my original bet. I had to reconsider my assumption that a longer trial would improve conversion and recognize that the data hadn’t established why users weren’t paying.
+- **One Aha.** The Aha was realizing I don’t need to prove my original idea was right. I just need to test my assumptions and use what I learn to decide what to do next.
+- **Takeaways.** I’ll be clearer about what’s an assumption versus what the data actually supports, and more willing to change my bet instead of trying to make the data fit it.
 
 ---
 
